@@ -5,7 +5,7 @@ The President is elected via a server-wide two turn election system every two mo
 > If no candidates reach a majority of votes, a second turn is held with only the two candidates that received the most votes in the first turn
 ***
 
-* The President is a member of the senate
+* The President is a member of the [senate](https://github.com/HojaMC/Hoja/wiki/Senate)
 * The President may not be a member of the [house of representatives](https://github.com/HojaMC/Hoja/wiki/House-of-Representatives)
 * The President may veto bills in the senate
 * The President may sign and pass executive orders that may be countered by a majority vote in the senate
