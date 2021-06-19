@@ -1,1 +1,1 @@
-Territories are regions that are not populated enough to be considered [states](https://github.com/HojaMC/Hoja/wiki/States)
+Territories are regions that are not controlled by [Nations](https://github.com/HojaMC/Hoja/wiki/States)
