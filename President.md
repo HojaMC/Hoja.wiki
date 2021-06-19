@@ -9,4 +9,4 @@ The President is elected via a server-wide two turn election system every two mo
 * The President may not be a member of the [house of representatives](https://github.com/HojaMC/Hoja/wiki/House-of-Representatives)
 * The President may veto bills in the senate
 * The President may sign and pass executive orders that may be countered by a majority vote in the senate
-* The President may appoint one judge at the beginning of their term to be part of the council of judges
+* The President may appoint one judge at the beginning of their term to be part of the [Council of Judges](https://github.com/HojaMC/Hoja/wiki/Council-of-Judges)
