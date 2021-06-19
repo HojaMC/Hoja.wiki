@@ -7,5 +7,5 @@ They are elected every month by the [House of Representatives](https://github.co
 
 * The Prime Minister is still a member of the [house of representatives](https://github.com/HojaMC/Hoja/wiki/House-of-Representatives) 
 * The Prime Minister cannot have a seat in the senate
-* The Prime Minister has to fill in all the Minister positions within 3 days, or else another prime minister vote is to be held
+* The Prime Minister has to fill in all the [Minister](https://github.com/HojaMC/Hoja/wiki/Ministers) positions within 3 days, or else another prime minister vote is to be held
 * The Prime Minister may veto laws in the house of representatives 
