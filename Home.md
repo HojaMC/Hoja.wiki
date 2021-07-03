@@ -12,6 +12,7 @@ Plugin Usage:
 * [Brewery](https://github.com/DieReicheErethons/Brewery/wiki) 
 * [Mapart](https://www.spigotmc.org/resources/imageonmap.26585/) 
 * [MCMMO](https://mcmmo.org/wiki/Main_Page) 
+* [Shops](https://www.spigotmc.org/resources/chestshop.51856)
 
 * /sit: You can sit down by right-clicking slabs and carpets, or using /sit.
 
